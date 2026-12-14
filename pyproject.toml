@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 dependencies = [
     "torch>=2.1.0",
     "numpy>=1.26",
-    "gymnasium==1.2.3",
+    "gymnasium[mujoco]==1.2.3",
     "imageio>=2.38.0",
     "jupyterlab>=4.6.7",
     "matplotlib>=3.10.9",
